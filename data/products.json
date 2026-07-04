@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "name": "لپ‌تاپ ASUS",
+        "price": 25000000,
+        "category": "electronics",
+        "stock": 10,
+        "created_at": "2024-01-01 10:00:00"
+    },
+    {
+        "id": 2,
+        "name": "گوشی iPhone 15",
+        "price": 45000000,
+        "category": "electronics",
+        "stock": 5,
+        "created_at": "2024-01-01 10:00:00"
+    }
+]
